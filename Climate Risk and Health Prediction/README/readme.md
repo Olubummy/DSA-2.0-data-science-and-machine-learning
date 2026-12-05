@@ -265,4 +265,3 @@ Climate-Risk-Health-Prediction/
 - Didan, K. (2021). [MODIS/Terra MOD13Q1 V061](https://doi.org/10.5067/MODIS/MOD13Q1.061).
 - U.S. Geological Survey. [SRTM 1 Arc-Second Global](https://www.usgs.gov/centers/eros/science/usgs-eros-archive-digital-elevation-shuttle-radar-topography-mission-srtm-1).
 
----
