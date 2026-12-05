@@ -243,7 +243,6 @@ Climate-Risk-Health-Prediction/
 - **Joblib** — saving and loading the fitted pipeline.
 - **Matplotlib** — charts used in the report.
 
-```
 
 ## Conclusion
 
