@@ -1046,9 +1046,7 @@ This acquisition and integration procedure is recommended future work. It was no
 | No causal design | Associations do not prove climate causes deaths | Use appropriate epidemiological causal design |
 | Versions not recorded | Exact computational environment not reproducible from outputs | Record package versions and notebook metadata |
 
-These limitations are not minor reporting details. They define what conclusions can and cannot be drawn. The project should be presented as an initial classification prototype with documented evaluation weaknesses, not as a validated clinical or public-health system.
 
-<a id="section-13"></a>
 
 ## 13. Discussion and Answers to Project Questions
 
@@ -1065,21 +1063,10 @@ These limitations are not minor reporting details. They define what conclusions 
 | RQ7: Can it predict unseen records? | It generated 1,030 predictions for Test.csv. | Answered |
 | RQ8: What limits reliability? | Missing label method, absent extra features, drift, unlabelled test and repeated evaluation use. | Answered |
 
-### 13.2 Does the prediction solve the business problem?
-
-The predictions complete the technical step of assigning a class to each unlabelled record. However, generating a prediction is not the same as solving an operational problem. The project has not shown that the predictions are accurate enough for a real-world decision, and it has not established the intended business action that should follow a Class 1 or Class 0 result.
-
-The current model is best described as a retrospective classification prototype. It does not predict the future mortality of people who are currently alive, does not estimate population-level mortality risk and does not demonstrate that climate caused the recorded deaths.
-
-### 13.3 Practical implication
-
-Before operational use, the project needs an agreed decision purpose, verified target labels, relevant environmental features, independent chronological validation and an assessment of the consequences of false-positive and false-negative classifications.
-
-<a id="section-14"></a>
 
 ## 14. Conclusion and Recommendations
 
-### 14.1 Final conclusion
+### 14.1 Conclusion
 
 The project successfully developed a machine learning classification model capable of generating predictions for climate-sensitive and non-climate-sensitive mortality records. The selected Logistic Regression model demonstrated 74.29% accuracy during random holdout evaluation and generated predictions for 1,030 previously unlabelled records.
 
@@ -1097,19 +1084,6 @@ However, chronological evaluation produced an accuracy of 67.47%, indicating tha
 - If the goal is population risk estimation, obtain population denominators and redesign the analysis accordingly.
 - Document Python/library versions and retain the notebook, model, predictions and source-data versions.
 
-### 14.3 Final project position
-
-| Workstream | Status |
-|---|---|
-| Data inspection and EDA | Completed |
-| Initial feature engineering and preprocessing | Completed |
-| Model development and comparison | Completed |
-| Chronological evaluation and error analysis | Completed with performance limitations |
-| Predictions for 1,030 external records | Completed; accuracy unverified |
-| Additional environmental feature acquisition and merge | Not completed |
-| Independent labelled external evaluation | Not available |
-
-<a id="section-15"></a>
 
 ## 15. References and Appendices
 
@@ -1177,28 +1151,4 @@ U.S. Geological Survey. (n.d.). USGS EROS Archive: Digital elevation - Shuttle R
 | Training rows | 2,473 |
 | Original predictors | 13 |
 
-#### Appendix C. Final evidence checklist
 
-- Retain the executed Colab notebook and its outputs.
-- Retain the selected model pipeline file.
-- Retain the external predictions CSV.
-- Retain the supplied training/test files and data dictionaries.
-- Do not describe unlabelled external predictions as accuracy.
-- Do not claim that the 16 environmental features were acquired or merged.
-- State the chronological performance result and its limitations.
-
----
-
-## Final project status at a glance
-
-| Workstream | Status |
-|---|---|
-| Data inspection and EDA | Completed |
-| Initial feature engineering and preprocessing | Completed |
-| Model development and comparison | Completed |
-| Chronological evaluation and error analysis | Completed with performance limitations |
-| Predictions for 1,030 external records | Completed; accuracy unverified |
-| Additional environmental feature acquisition and merge | Not completed |
-| Independent labelled external evaluation | Not available |
-
-**Overall conclusion:** The project demonstrates a complete initial machine-learning workflow and produces a reusable classification pipeline. 
