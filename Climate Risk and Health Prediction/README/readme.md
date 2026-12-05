@@ -18,8 +18,6 @@ This project explores whether demographic, geographical, temporal and climate-re
 
 The workflow order include; **problem understanding → data understanding → data cleaning → EDA and visualization → feature engineering → preprocessing → model development → cross-validation and hyperparameter tuning → evaluation → external prediction**. This order distinguishes checking and correcting the data from exploring patterns in the cleaned dataset and from transformations performed specifically for machine learning.
 
-**Important interpretation boundary:** The model learns to reproduce the dataset-provided label. The work does not establish that climate caused any individual death, predict future deaths among living people, estimate population mortality rates, or demonstrate a clinically validated early-warning system.
-
 ## Key results
 
 | Evaluation setting | Accuracy | Balanced accuracy | ROC-AUC |
