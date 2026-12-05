@@ -28,7 +28,7 @@
 
 > **Action required before submission:** Replace the placeholders below with the full names of everyone who actively collaborated on the project. Add or remove rows to match the actual group. Do not leave placeholders in the submitted copy.
 
-| No. | Group member's full name | Main contribution / responsibility |
+| No. | Group member's full name | Contribution  |
 |---:|---|---|
 | 1 | [Enter full name of member 1] | [Data understanding, coordination or other actual contribution] |
 | 2 | [Enter full name of member 2] | [Data cleaning, validation or other actual contribution] |
@@ -83,7 +83,11 @@ The selected model generated predictions for all 1,030 records in `Test.csv`: 69
 
 ### 1.1 Background and context
 
-Climate and environmental conditions vary across time and geographical location. Temperature, rainfall, vegetation and terrain describe different aspects of environmental exposure. These variables can be useful when investigating patterns in health-related datasets, provided the observations and target definitions are appropriate for the research question.
+Climate change and environmental variability can influence public health through exposure to extreme temperatures, changing rainfall patterns and other environmental conditions. These factors may increase health vulnerabilities, particularly among certain demographic groups and communities.
+
+Public-health authorities need reliable information to understand how environmental conditions relate to mortality and identify populations that may be more vulnerable to climate-related health impacts. However, without adequate analysis of historical mortality, demographic and climate data, identifying patterns and prioritising appropriate public-health interventions can be challenging.
+
+This project aims to analyse historical mortality records alongside climate and environmental indicators to investigate patterns associated with climate-sensitive deaths in communities in Uganda. The analysis will explore how temperature, rainfall, vegetation conditions, geographical characteristics and demographic factors relate to the recorded climate-sensitive mortality classification.
 
 Machine learning methods can identify patterns in datasets that contain a mixture of numerical and categorical variables. In supervised classification, a model learns from examples for which the target label is already known. It then applies the learned relationship to new records for which the target label is unavailable.
 
@@ -103,7 +107,7 @@ This report treats the task as retrospective classification of supplied records.
 
 #### 1.4 Problem statement
 
-The supplied data contain demographic, geographical and climate-related information associated with recorded deaths. The project investigates whether these available variables can predict the supplied climate-sensitivity class and whether the learned relationship remains useful on records from later years.
+The  data contain demographic, geographical and climate-related information associated with recorded deaths. The project investigates whether these available variables can predict the supplied climate-sensitivity class and whether the learned relationship remains useful on records from later years.
 
 #### 1.5 Aim
 
