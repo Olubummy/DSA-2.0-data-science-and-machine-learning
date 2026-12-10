@@ -9,7 +9,7 @@
 | Course | Data Science and Machine Learning |
 | Institution | Incubator Hub |
 | Lecturer / Supervisor | Mr Isreal Odeajo |
-| Contributors | Olubunmi Adesanmi, Kingsley Pharez Ubongabasi & Olaniyan Damilare Samuel |
+| Contributors | Adesanmi Olubunmi, Kingsley Pharez Ubongabasi & Olaniyan Damilare Samuel |
 | Problem Type | Supervised Binary Classification |
 
 
