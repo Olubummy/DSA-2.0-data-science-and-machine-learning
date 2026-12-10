@@ -10,7 +10,6 @@
 | Institution | Incubator Hub |
 | Lecturer / Supervisor | Mr Isreal Odeajo |
 | Contributors | Adesanmi Olubunmi, Kingsley Pharez Ubongabasi & Olaniyan Damilare Samuel |
-| Problem Type | Supervised Binary Classification |
 
 
 ## Table of Contents
