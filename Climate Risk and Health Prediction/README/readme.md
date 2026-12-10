@@ -1,5 +1,17 @@
 # Predictive Modeling of Climate-Sensitive Mortality Risk
 
+### ## 4. Project Information
+
+| Item | Description |
+|---|---|
+| Project Title | Predictive Modelling of Climate_Sensitive Mortality Risk  |
+| Project Group | Group 174 |
+| Course | Data Science and Machine Learning |
+| Institution | Incubator Hub |
+| Lecturer / Supervisor | Mr Isreal Odeajo |
+| Contributors | Olubunmi Adesanmi, Kingsley Pharez Ubongabasi & Olaniyan Damilare Samuel |
+| Problem Type | Supervised Binary Classification |
+
 
 ## Table of Contents
 
